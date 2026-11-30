@@ -100,8 +100,7 @@ supabase: {
 - `tags`: z. B. `React, Supabase`
 - `sort`: kleinere Zahl steht weiter oben
 
-Änderungen erscheinen sofort nach einem Neuladen der Seite. Ist die Tabelle leer, zeigt die Seite die
-`fallbackProjects` aus `config.js`.
+Änderungen erscheinen nach einem Neuladen. Bei gefüllter Tabelle bleiben deren Einträge und Reihenfolge erhalten; fehlende kuratierte Projekte aus `js/config.js` werden anhand URL bzw. Titel ergänzt. Ist die Tabelle leer, werden alle `fallbackProjects` angezeigt.
 
 ### 2.5 Nachrichten lesen
 

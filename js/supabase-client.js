@@ -12,7 +12,23 @@
       try {
         var r = await client.from("projects").select("title,description,url,tags").order("sort", { ascending: true });
         if (r.error || !r.data || !r.data.length) return CONFIG.fallbackProjects;
-        return r.data;
+        var projects = r.data.slice();
+        var normalizeUrl = function (value) {
+          var url = String(value || "").trim().toLowerCase();
+          while (url.endsWith("/")) url = url.slice(0, -1);
+          return url;
+        };
+        CONFIG.fallbackProjects.forEach(function (fallback) {
+          var fallbackUrl = normalizeUrl(fallback.url);
+          var fallbackTitle = String(fallback.title || "").trim().toLowerCase();
+          var exists = projects.some(function (project) {
+            var projectUrl = normalizeUrl(project.url);
+            var projectTitle = String(project.title || "").trim().toLowerCase();
+            return (fallbackUrl && projectUrl === fallbackUrl) || (fallbackTitle && projectTitle === fallbackTitle);
+          });
+          if (!exists) projects.push(fallback);
+        });
+        return projects;
       } catch (e) { return CONFIG.fallbackProjects; }
     },
     githubSession: async function () {
