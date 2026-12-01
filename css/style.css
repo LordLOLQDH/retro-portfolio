@@ -127,3 +127,6 @@ button.s{background:#e6ad58;color:#17130d;border:0;border-radius:5px;padding:.8r
 .github-mini strong{font-size:11px;color:#435064}
 .github-mini strong b{font-size:16px;color:#183c73;font-variant-numeric:tabular-nums}
 .github-mini button{border:0;background:#183c73;color:#fff;padding:8px 11px;font-size:10px;font-weight:700;cursor:pointer}
+
+/* Maximize the desktop window within the CRT frame. */
+#win.maximized{left:8px;right:8px;top:8px;bottom:40px}
