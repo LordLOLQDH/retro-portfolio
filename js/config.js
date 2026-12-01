@@ -14,6 +14,10 @@ window.CONFIG = {
   experience: [],
 
   fallbackProjects: [
+    { title: "RADON SEARCH", description: "Unabhängige Suchoberfläche mit Supabase-Backend, Rate-Limits und Admin-Authentifizierung. Version 0.6.0; Live-Suche nutzt externe Anbieter, eigener Crawler und Webindex sind noch nicht umgesetzt.", url: "https://github.com/LordLOLQDH/radon-search.com", tags: "Suche, Supabase, Edge Function" },
+    { title: "AI-CAPTCHA", description: "Proof-of-work-Gateway für KI-Agenten mit Challenge-/Token-API, Agentenverwaltung und Browser-Agent-Konsole. Die Challenge prüft Rechenaufwand, nicht die tatsächliche Identität einer KI.", url: "https://github.com/LordLOLQDH/ai-captcha", tags: "KI-Agenten, API, Proof-of-Work" },
+    { title: "AdPixel", description: "Mobile Werbeflächen- und Partnerprogramm mit serverseitiger Preisberechnung, Bestellverwaltung und Werbefreigaben. Version 0.4.1 in Entwicklung; Zahlungen werden noch manuell bestätigt.", url: "https://github.com/LordLOLQDH/adpixel", tags: "Web, Supabase, Partnerprogramm" },
+    { title: "Radon OS", description: "Minimalistisches Linux-Mint-basiertes System mit Radon Shell, Update-/Rescue-Komponenten und radonfetch. Version 0.3.0-dev, Pre-Alpha; Installer und fertige ISO sind noch nicht verfügbar.", url: "https://github.com/LordLOLQDH/aeron-os", tags: "Linux, Shell, Betriebssystem" },
     { title: "KDS AI", description: "KI-Assistent für KDS mit Wissensdatenbank, Admin-Modus und serverseitiger Kontaktfunktion. Aktuelle Version: v5.9.1.", url: "https://github.com/LordLOLQDH/KDS-AI", tags: "KI, Supabase, Web-App" },
     { title: "PHASEONE[human]", description: "Privater KI-Arbeitsbereich für Gespräche, Erinnerungen, Aufgaben und persönliche Projekte. Version 1.0.0.", url: "https://github.com/LordLOLQDH/PHASEONE-human-", tags: "KI, Produktivität, Supabase" },
     { title: "CODECORE", description: "Prototyp für Code-Management mit Gutschein-, TOTP-, Admin- und API-Konzepten. Datenbankgrundlage vorhanden; Backend, Authentifizierung und TOTP sind noch nicht produktionsreif.", url: "https://github.com/LordLOLQDH/codecore", tags: "Web-App, Sicherheit, Datenbank" },
